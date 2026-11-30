@@ -2,7 +2,7 @@
 # VolvoMagicTunerStudio - release
 
 **[Download the latest release](https://github.com/TysiacSzescset/VolvoMagicTunerStudio-releases/releases/latest)**  
-All you need is exe file. No installation needed. This is standalone app.
+All you need is the exe file. No installation needed. This is a standalone app.
 
 ## Supported car platforms:
 
@@ -19,16 +19,16 @@ Support for reading/clearing diagnostic trouble codes (DTCs), including detailed
 
 * Writing to the flash memory is free and unrestricted.
 * Reading from the flash memory is encrypted.
-* Logging is encrypted
+* Logging is encrypted.
 * Please contact me if you wish to decrypt the read content/logs.
 
 ## How to use the app
 
 ### Select interface and car platform.  
 
-Select you interface and your car platform. Then hit Connect. The Status bar at the top will turn green and display the message "Connected".
+Select your interface and your car platform. Then hit Connect. The Status bar at the top will turn green and display the message "Connected".
 
-**WARNING** Make sure you select proper car platform!
+**WARNING** Make sure you select the proper car platform!
 
 <img width="755" height="491" alt="image" src="https://github.com/user-attachments/assets/e6106982-336e-45d4-81f3-566583c79b4f" />
 
@@ -47,7 +47,7 @@ Then _Write flash_ and confirm.
 Leave default settings for standard ECU writing.  
 Writing takes around 2-4mins depending on the platform. 
 
-**WARNING** If you select a file that is not compatible with the car ECU, the application will most likely display a warning. Even so, ensure 100% that you are uploading the correct file for the appropriate platform. Do not flash random files found on the internet—even ones you have modified yourself—unless you are 100% certain of what you are doing. It is very easy to “brick” ECU, and an incorrect or poorly tuned file can even lead to damage to the engine itself.
+**WARNING** If you select a file that is not compatible with the car ECU, the application will most likely display a warning. Even so, ensure 100% that you are uploading the correct file for the appropriate platform. Do not flash random files found on the internet—even ones you have modified yourself—unless you are 100% certain of what you are doing. It is very easy to “brick” the ECU, and an incorrect or poorly tuned file can even lead to damage to the engine itself.
 
 <img width="422" height="473" alt="image" src="https://github.com/user-attachments/assets/d4502fa7-b0dd-44c1-9dee-7b138b86d3a6" />
 
