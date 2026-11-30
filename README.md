@@ -2,7 +2,7 @@
 # VolvoMagicTunerStudio - release
 
 **[Download the latest release](https://github.com/TysiacSzescset/VolvoMagicTunerStudio-releases/releases/latest)**  
-All you need is the exe file. No installation needed. This is a standalone app.
+All you need is the .exe file. No installation needed. This is a standalone app.
 
 ## Supported car platforms:
 
@@ -41,7 +41,7 @@ Reading takes around 90-120s depending on the platform.
 <img width="431" height="374" alt="image" src="https://github.com/user-attachments/assets/2b26a95f-f28c-4650-a983-ce70a114c5a8" />
 
 ### Writing flash:  
-Hit _Write flash_ button.  
+Hit _Flash write_ button.  
 Next, select the file you want to flash.  
 Then _Write flash_ and confirm.
 Leave default settings for standard ECU writing.  
@@ -67,7 +67,7 @@ You can click on an error to open a window containing additional details and a s
 
 ### Logging:
 Hit the _Live logging_ button. A new window will open. Select a logging definition (files containing the variables to be recorded, prepared for your specific vehicle) and the destination path where the data should be saved.  
-Then, click "Start" to begin logging. Click "Stop" to end the process and save the data to the disk (until this point, the data will not be permanently saved).  
+Then, click "Start" to begin logging. Click "Stop" to end the process and save the data to disk (until this point, the data will not be permanently saved).  
 The gauges can be customized to suit your needs, though the default set should be sufficient for typical use cases.
 
 <img width="800" height="600" alt="image" src="https://github.com/user-attachments/assets/405ca481-f174-4185-81fe-7cb277a92934" />
