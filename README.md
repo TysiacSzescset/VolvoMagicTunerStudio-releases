@@ -6,15 +6,15 @@ All you need is the .exe file. No installation needed. This is a standalone app.
 
 ## Supported car platforms:
 
- - [x] **Volvo ME7 P80, P2** - ECU OBD in-car reading/writing/logging
- - [x] **Volvo ME9 P1** - ECU OBD in-car reading/writing/logging
- - [x] **Ford ME9** with Volvo 2.5T engine - ECU OBD in-car writing/reading/logging
- - [ ] **Volvo Denso** with 5/6-cylinder engines - coming soon
+- ✅ **Volvo ME7 P80, P2** - ECU OBD in-car reading/writing/logging
+- ✅ **Volvo ME9 P1** - ECU OBD in-car reading/writing/logging
+- ✅ **Ford ME9** with Volvo 2.5T engine - ECU bench writing/reading/logging
+- 🚧 **Volvo Denso P3** with 5/6-cylinder engines - coming soon...
 
 ## Supported interfaces:
 
- - [x] DICE
- - [x] Mongoose
+- ✅ DICE
+- ✅ Mongoose
 
 Support for reading/clearing diagnostic trouble codes (DTCs), including detailed error descriptions.
 
