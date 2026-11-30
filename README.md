@@ -1,6 +1,8 @@
 
 # VolvoMagicTunerStudio - release
 
+**[Download the latest release](https://github.com/TysiacSzescset/VolvoMagicTunerStudio-releases/releases/latest)**
+
 ## Supported car platforms:
 
  - [x] **Volvo ME7 P80, P2** - ECU OBD in-car reading/writing/logging
