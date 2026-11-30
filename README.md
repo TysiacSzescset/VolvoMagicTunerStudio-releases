@@ -1,7 +1,8 @@
 
 # VolvoMagicTunerStudio - release
 
-**[Download the latest release](https://github.com/TysiacSzescset/VolvoMagicTunerStudio-releases/releases/latest)**
+**[Download the latest release](https://github.com/TysiacSzescset/VolvoMagicTunerStudio-releases/releases/latest)**  
+All you need is exe file. No installation needed. This is standalone app.
 
 ## Supported car platforms:
 
